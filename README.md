@@ -1,0 +1,1 @@
+This will be a gamepiece detection thing which will be updated for future games.
